@@ -24,6 +24,11 @@ const Navbar = () => {
           </Link>
           {isAuthenticated ? (
             <>
+              {user?.is_admin && (
+                <Link to="/admin" className="navbar-link admin-link">
+                  Admin
+                </Link>
+              )}
               <span className="navbar-user">Welcome, {user?.name}</span>
               <button onClick={handleLogout} className="navbar-button">
                 Logout

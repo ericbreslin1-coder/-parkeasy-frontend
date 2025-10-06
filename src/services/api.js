@@ -45,4 +45,13 @@ export const reviewsAPI = {
   deleteReview: (id) => api.delete(`/reviews/${id}`),
 };
 
+// Admin API
+export const adminAPI = {
+  getAllUsers: () => api.get('/admin/users'),
+  deleteUser: (id) => api.delete(`/admin/users/${id}`),
+  toggleUserStatus: (id) => api.put(`/admin/users/${id}/toggle-status`),
+  getAllReviews: () => api.get('/admin/reviews'),
+  getStats: () => api.get('/admin/stats'),
+};
+
 export default api;

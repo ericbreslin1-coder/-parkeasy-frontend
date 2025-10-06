@@ -8,7 +8,9 @@ import Register from './components/Register';
 import ParkingList from './components/ParkingList';
 import ParkingSpotForm from './components/ParkingSpotForm';
 import ParkingSpotDetail from './components/ParkingSpotDetail';
+import AdminDashboard from './components/AdminDashboard';
 import ProtectedRoute from './components/ProtectedRoute';
+import AdminRoute from './components/AdminRoute';
 import './App.css';
 
 function App() {
@@ -37,6 +39,14 @@ function App() {
                 <ProtectedRoute>
                   <ParkingSpotForm />
                 </ProtectedRoute>
+              }
+            />
+            <Route
+              path="/admin"
+              element={
+                <AdminRoute>
+                  <AdminDashboard />
+                </AdminRoute>
               }
             />
             <Route path="*" element={<Navigate to="/" replace />} />
