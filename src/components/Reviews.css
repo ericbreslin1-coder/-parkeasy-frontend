@@ -1,0 +1,166 @@
+.review-form {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.review-form h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.review-login-prompt {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.rating-input {
+  margin-bottom: 20px;
+}
+
+.rating-input label {
+  display: block;
+  margin-bottom: 8px;
+  color: #555;
+  font-weight: 500;
+}
+
+.stars-input {
+  display: flex;
+  gap: 5px;
+}
+
+.stars-input .star {
+  font-size: 32px;
+  color: #ddd;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.stars-input .star.filled {
+  color: #ffc107;
+}
+
+.stars-input .star:hover {
+  color: #ffb300;
+}
+
+.review-list {
+  margin-top: 30px;
+}
+
+.reviews-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #eee;
+}
+
+.reviews-summary h3 {
+  margin: 0;
+  color: #333;
+}
+
+.average-rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rating-number {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.stars {
+  display: flex;
+  gap: 2px;
+}
+
+.stars span {
+  font-size: 20px;
+  color: #ddd;
+}
+
+.stars span.filled {
+  color: #ffc107;
+}
+
+.reviews-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.review-item {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.review-user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.review-user {
+  font-weight: 600;
+  color: #333;
+}
+
+.review-comment {
+  color: #666;
+  line-height: 1.6;
+  margin: 10px 0;
+}
+
+.review-date {
+  font-size: 12px;
+  color: #999;
+}
+
+.btn-delete-review {
+  padding: 6px 12px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background-color 0.3s;
+}
+
+.btn-delete-review:hover {
+  background-color: #da190b;
+}
+
+.reviews-loading {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+}
+
+.no-reviews {
+  text-align: center;
+  padding: 30px;
+  color: #999;
+  background: #f9f9f9;
+  border-radius: 8px;
+}

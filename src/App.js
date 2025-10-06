@@ -1,24 +1,49 @@
-import logo from './logo.svg';
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import { AuthProvider } from './context/AuthContext';
+import Navbar from './components/Navbar';
+import Home from './components/Home';
+import Login from './components/Login';
+import Register from './components/Register';
+import ParkingList from './components/ParkingList';
+import ParkingSpotForm from './components/ParkingSpotForm';
+import ParkingSpotDetail from './components/ParkingSpotDetail';
+import ProtectedRoute from './components/ProtectedRoute';
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <AuthProvider>
+      <Router>
+        <div className="App">
+          <Navbar />
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/login" element={<Login />} />
+            <Route path="/register" element={<Register />} />
+            <Route path="/parking" element={<ParkingList />} />
+            <Route path="/parking/:id" element={<ParkingSpotDetail />} />
+            <Route
+              path="/parking/new"
+              element={
+                <ProtectedRoute>
+                  <ParkingSpotForm />
+                </ProtectedRoute>
+              }
+            />
+            <Route
+              path="/parking/edit/:id"
+              element={
+                <ProtectedRoute>
+                  <ParkingSpotForm />
+                </ProtectedRoute>
+              }
+            />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
+        </div>
+      </Router>
+    </AuthProvider>
   );
 }
 
